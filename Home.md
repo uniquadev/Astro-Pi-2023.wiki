@@ -7,8 +7,7 @@ We established an alternative goal as a contingency plan in case the acquired sa
 excessive cloud or water coverage. In such a scenario, we planned to utilise the compromised images to develop algorithms to estimate the  
 average cloud coverage and thickness and average sea surface temperature.  
 
-Through this comprehensive investigation, our team aspired to shed light on the extent and causes of desertification, thereby fostering  
-effective strategies for fighting this global challenge and promoting the sustainable use of natural resources.
+Through this comprehensive investigation, our team aspired to shed light on the extent and causes of desertification, thereby fostering effective strategies for fighting this global challenge and promoting the sustainable use of natural resources.
 
 ![Desertification](https://en.ird.fr/sites/ird_fr/files/2020-01/desertification.png)
 > Figure 1: Desertification is a type of land degradation into drylands
