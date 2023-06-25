@@ -17,7 +17,8 @@ More precisely to distinguish drought versus non-drought areas we will write a P
 - Calculate the average NDVI value of the same places over the past years using data from Google Earth Engine.
 - Calculate the Vegetation Condition Index from Long-term Maximum and Long-term Minimum of the NDVI collected data. 
 - The resulting percentage is situated between the extreme values (minimum and maximum) in the previous years. Lower and higher values therefore indicate bad and good vegetation state conditions, respectively.
-- Determine if the area is affected by desertification using a threshold of 40%.
+- Determine if the area is affected by desertification using a threshold of 40%.  
 
-![VCI](https://astro-pi.org/assets/about/the_computer/astro_pi_ir-57c78090b3b4e0d0fcc5f35870be4305b63e3f352a1a97e9b8facc1f67f4538b9b5e6b79d0e0ce4372559b9f6eaf9ebe383fee57536131b9e34809935223a6d0.jpg)
+
+![NoIR camera](https://astro-pi.org/assets/about/the_computer/astro_pi_ir-57c78090b3b4e0d0fcc5f35870be4305b63e3f352a1a97e9b8facc1f67f4538b9b5e6b79d0e0ce4372559b9f6eaf9ebe383fee57536131b9e34809935223a6d0.jpg)
 > AstroPI NoIR camera
