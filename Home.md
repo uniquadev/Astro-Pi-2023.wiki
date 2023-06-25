@@ -1,4 +1,4 @@
-# PizzaDev's submission for Astro Pi Mission Space Lab 2023
+# PizzaDev's submission for Astro Pi Mission Space Lab 2022-23
 ## Introduction
 Desertification is a critical issue that poses significant threats to ecosystems and human livelihoods. This process, if left unchecked, can have catastrophic consequences, including the loss of biodiversity, deteriorating living conditions for various species and reduced agricultural yields. Addressing desertification is crucial to ensure sustainable development and mitigate the potential impacts on both the environment and society.  
 
