@@ -19,5 +19,5 @@ More precisely to distinguish drought versus non-drought areas we will write a P
 - The resulting percentage is situated between the extreme values (minimum and maximum) in the previous years. Lower and higher values therefore indicate bad and good vegetation state conditions, respectively.
 - Determine if the area is affected by desertification using a threshold of 40%.
 
-![VCI](https://images.squarespace-cdn.com/content/v1/6094283eae9aeb61ed03e03e/2aa6dbfd-8991-4507-b283-d5012d26e6d1/VCI2.png)
-> VCI classes based on percentages
+![VCI](https://astro-pi.org/assets/about/the_computer/astro_pi_ir-57c78090b3b4e0d0fcc5f35870be4305b63e3f352a1a97e9b8facc1f67f4538b9b5e6b79d0e0ce4372559b9f6eaf9ebe383fee57536131b9e34809935223a6d0.jpg)
+> AstroPI NoIR camera
