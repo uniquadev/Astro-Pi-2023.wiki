@@ -1,4 +1,4 @@
-## General Project Description
+# General Project Description
 The project made use of the Astro Pi NoIR camera to take photos of the earth surface.
 Location and time of each photo were retrieved using the "orbit" Python package and saved in the image itself as metadata with the help of the “exif” Python library. 
 Both “orbit” and “exif” are supported by the Flight OS.
