@@ -4,6 +4,8 @@ To ensure data quality, we employed algorithmic filtering, removing 97 dark, 124
 - The filtering for cloudy images was done by employing the Otsu's method for image thresholding: and algorithmic filtering that, assuming only to classes, calculates the optimal threshold to separate these two classes by minimizing the intra-class variance.
 - The filtering for sea images was done by employing a NDVI classifier: a classifier to remove images taken over water that makes use of the NDVI in order to distinguish water pixels; then the algorithm remove images with a water pixel percentage above a chosen threshold.
 
+![](https://ars.els-cdn.com/content/image/1-s2.0-S0030402617306022-gr1.jpg)  
+
 ## ROI Coordinates Estimation
 For the selected region of interest (ROI), we employed a customized GSD algorithm considering Earth's curvature, resulting in improved accuracy of corner coordinate estimation.
 Our estimation is still subject to some degree of error due to the fact that it does not take into account the rotation of the image.
@@ -14,5 +16,3 @@ In this experiment, our initial objective was to explore the relationship with u
 Subsequently, using the Google Earth Engine API, we extracted the average NDVI values (starting from 2019) for the area of interest in order to graphically represent an NDVI evolution chart. 
 
 This allowed us to gain valuable insights into the vegetation's condition over a specific time period. Additionally, we calculated the average VCI by utilizing the collected data used for the NDVI evolution representation.  
-
-![](https://physicsopenlab.org/wp-content/uploads/2017/01/leaf.jpg)
