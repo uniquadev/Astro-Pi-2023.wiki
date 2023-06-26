@@ -4,8 +4,8 @@ The filtering for the dark images was done by  turning the images into grayscale
 The filtering for cloudy images was done by employing the Otsu's method for image thresholding: and algorithmic filtering that, assuming only to classes, calculates the optimal threshold to separate these two classes by minimizing the intra-class variance.
 The filtering for sea images was done by employing a NDVI classifier: a classifier to remove images taken over water that makes use of the NDVI in order to distinguish water pixels; then the algorithm remove images with a water pixel percentage above a chosen threshold.
 
-## ROI Coordinates Extimation
-For the selected region of interest (ROI), we employed a customised GSD algorithm considering Earth's curvature, resulting in improved accuracy of corner coordinate estimation.
+## ROI Coordinates Estimation
+For the selected region of interest (ROI), we employed a customized GSD algorithm considering Earth's curvature, resulting in improved accuracy of corner coordinate estimation.
 Our estimation is still subject to some degree of error due to the fact that it does not take into account the rotation of the image.
 
 ## NDVI Evolution and VCI
