@@ -6,5 +6,10 @@ For the selected region of interest (ROI), we employed a customised GSD algorith
 Our estimation is still subject to some degree of error due to the fact that it does not take into account the rotation of the image.
 
 ## NDVI Evolution and VCI
-We managed to visualise the average NDVI evolution over ROI using historical data from 2019 onwards (obtained with google earth engine) as well as the image selected.
-This allowed us to gain valuable insights into the vegetation's condition over a specific time period. Additionally, we calculated the average VCI by utilizing the collected data used for the NDVI evolution representation.
+In this experiment, our initial objective was to explore the relationship with urban areas near the area of interest. However, due to complications arising from the lack of images for VCI application, we decided to gradually proceed with a study of the current NDVI using the image captured from the ISS.
+
+Subsequently, using the Google Earth Engine API, we extracted the average NDVI values (starting from 2019) for the area of interest in order to graphically represent an NDVI evolution chart. 
+
+This allowed us to gain valuable insights into the vegetation's condition over a specific time period. Additionally, we calculated the average VCI by utilizing the collected data used for the NDVI evolution representation.  
+
+![](https://physicsopenlab.org/wp-content/uploads/2017/01/leaf.jpg)
